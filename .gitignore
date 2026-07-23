@@ -1,0 +1,23 @@
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+.cache/
+tmp/
+temp/
+captures/temp/
+browser-data/
+chrome-data/
+
+# editor / OS cruft
+.vscode/
+.idea/
+*.swp
+
+# never publish local QA artifacts into the deployed site
+deployment-captures/
+PRE_DEPLOY_QA.md
+DEPLOYMENT_REPORT.md
